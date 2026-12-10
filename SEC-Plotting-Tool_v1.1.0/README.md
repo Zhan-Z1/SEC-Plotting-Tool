@@ -12,7 +12,7 @@ Author: ZHAN · Version 1.1.0
 
 ## Just want to use it, not read code
 
-Download `SEC_Plotting_Tool.exe` from [Releases](../releases) and double-click it.
+Download `SEC_Plotting_Tool.exe` from [Releases](../Releases) and double-click it.
 Windows 10 / 11 64-bit. **No Python installation, no internet connection needed.**
 
 First launch takes 2–5 seconds (the single-file executable unpacks itself), then it's fast.
